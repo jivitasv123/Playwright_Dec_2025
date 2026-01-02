@@ -1,0 +1,20 @@
+{
+    "login": {
+        "url": "https://www.demoblaze.com/",
+        "username": "Jivita",
+        "password": "12345"
+    },
+    "products": [
+        "Samsung galaxy s6",
+        "Nokia lumia 1520",
+        "Sony xperia z5"
+    ],
+    "order": {
+        "name": "Jivita",
+        "country": "India",
+        "city": "Chennai",
+        "card": "4111111111111111",
+        "month": "12",
+        "year": "2026"
+    }
+}

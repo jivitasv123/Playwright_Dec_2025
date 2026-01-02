@@ -1,0 +1,152 @@
+<testsuites id="" name="" tests="5" failures="1" skipped="1" errors="0" time="27.832724000000002">
+<testsuite name="Reports.spec.js" timestamp="2026-01-02T09:49:27.129Z" hostname="chromium" tests="5" failures="1" skipped="1" time="51.133" errors="0">
+<testcase name="Login - valid credentials (PASS)" classname="Reports.spec.js" time="4.568">
+</testcase>
+<testcase name="Login - invalid credentials (FAIL)" classname="Reports.spec.js" time="25.593">
+<failure message="Reports.spec.js:27:5 Login - invalid credentials (FAIL)" type="FAILURE">
+<![CDATA[  [chromium] › Reports.spec.js:27:5 › Login - invalid credentials (FAIL) › Verify success ──────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /logged-in-successfully/
+    Received string:  "https://practicetestautomation.com/practice-test-login/"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        9 × unexpected value "https://practicetestautomation.com/practice-test-login/"
+
+
+      37 |
+      38 |     await test.step('Verify success', async () => {
+    > 39 |         await expect(page).toHaveURL(/logged-in-successfully/);
+         |                            ^
+      40 |         await expect(page.locator('text=Congratulations')).toBeVisible();
+      41 |     });
+      42 | });
+        at C:\Users\jivit\Jivita\DP_Academy\Playwright_Concepts\tests\Reports.spec.js:39:28
+        at C:\Users\jivit\Jivita\DP_Academy\Playwright_Concepts\tests\Reports.spec.js:38:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\Reports-Login---invalid-credentials-FAIL--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\Reports-Login---invalid-credentials-FAIL--chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\Reports-Login---invalid-credentials-FAIL--chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /logged-in-successfully/
+    Received string:  "https://practicetestautomation.com/practice-test-login/"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        9 × unexpected value "https://practicetestautomation.com/practice-test-login/"
+
+
+      37 |
+      38 |     await test.step('Verify success', async () => {
+    > 39 |         await expect(page).toHaveURL(/logged-in-successfully/);
+         |                            ^
+      40 |         await expect(page.locator('text=Congratulations')).toBeVisible();
+      41 |     });
+      42 | });
+        at C:\Users\jivit\Jivita\DP_Academy\Playwright_Concepts\tests\Reports.spec.js:39:28
+        at C:\Users\jivit\Jivita\DP_Academy\Playwright_Concepts\tests\Reports.spec.js:38:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\Reports-Login---invalid-credentials-FAIL--chromium-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\Reports-Login---invalid-credentials-FAIL--chromium-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\Reports-Login---invalid-credentials-FAIL--chromium-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\Reports-Login---invalid-credentials-FAIL--chromium-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\Reports-Login---invalid-credentials-FAIL--chromium-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /logged-in-successfully/
+    Received string:  "https://practicetestautomation.com/practice-test-login/"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        9 × unexpected value "https://practicetestautomation.com/practice-test-login/"
+
+
+      37 |
+      38 |     await test.step('Verify success', async () => {
+    > 39 |         await expect(page).toHaveURL(/logged-in-successfully/);
+         |                            ^
+      40 |         await expect(page.locator('text=Congratulations')).toBeVisible();
+      41 |     });
+      42 | });
+        at C:\Users\jivit\Jivita\DP_Academy\Playwright_Concepts\tests\Reports.spec.js:39:28
+        at C:\Users\jivit\Jivita\DP_Academy\Playwright_Concepts\tests\Reports.spec.js:38:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\Reports-Login---invalid-credentials-FAIL--chromium-retry2\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\Reports-Login---invalid-credentials-FAIL--chromium-retry2\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\Reports-Login---invalid-credentials-FAIL--chromium-retry2\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\Reports-Login---invalid-credentials-FAIL--chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\Reports-Login---invalid-credentials-FAIL--chromium\video.webm]]
+
+[[ATTACHMENT|test-results\Reports-Login---invalid-credentials-FAIL--chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\Reports-Login---invalid-credentials-FAIL--chromium-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\Reports-Login---invalid-credentials-FAIL--chromium-retry1\video.webm]]
+
+[[ATTACHMENT|test-results\Reports-Login---invalid-credentials-FAIL--chromium-retry1\error-context.md]]
+
+[[ATTACHMENT|test-results\Reports-Login---invalid-credentials-FAIL--chromium-retry1\trace.zip]]
+
+[[ATTACHMENT|test-results\Reports-Login---invalid-credentials-FAIL--chromium-retry2\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\Reports-Login---invalid-credentials-FAIL--chromium-retry2\video.webm]]
+
+[[ATTACHMENT|test-results\Reports-Login---invalid-credentials-FAIL--chromium-retry2\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Flaky UI loading example" classname="Reports.spec.js" time="7.107">
+</testcase>
+<testcase name="Feature not ready yet (SKIPPED)" classname="Reports.spec.js" time="0">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Screenshot" classname="Reports.spec.js" time="13.865">
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","5880","Login - valid credentials (PASS)","chromium","2026-01-02","passed","2026-01-02","","Reports.spec.js","",""
+"","3","Feature not ready yet (SKIPPED)","chromium","2026-01-02","skipped","2026-01-02","","Reports.spec.js","",""
+"","16921","Screenshot","chromium","2026-01-02","passed","2026-01-02","","Reports.spec.js","",""
+"","7726","Login - invalid credentials (FAIL)","chromium","2026-01-02","failed","2026-01-02","","Reports.spec.js","",""
+"","7053","Flaky UI loading example","chromium","2026-01-02","passed","2026-01-02","","Reports.spec.js","",""
+"","7926","Login test with retries","chromium","2026-01-02","failed","2026-01-02","","Retries.spec.js","",""
+"","17993","POM Demo","chromium","2026-01-02","passed","2026-01-02","","POM.spec.js","",""
